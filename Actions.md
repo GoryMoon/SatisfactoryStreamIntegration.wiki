@@ -1,5 +1,5 @@
 # Actions
-The options for the actions and the defaults can be found below.
+The options for the actions and the defaults can be found below, if the fields aren't provided the values below will be used.
 
 All actions that have numbers as a string support the use of calculation from the event data.
 
@@ -20,18 +20,25 @@ Dropps all the items in front of the player
 ```json
 {
 	"type": "inventory_bomb",
-	"spread": 200
+	"spread": 2
 }
 ```
-`spread` is a range the is can randomize in front of the player to place the items
+`spread` Is a range in meters that it randomizes in front of the player to place the items
 
 ## Move Player
 ```json
 {
 	"type": "move_player",
-	"amount": "10.0"
+	"amount": "10.0",
+	"amount_vertical": "-1",
+	"no_fall_damage": 5.0
 }
 ```
+`amount` The distance horizontally it tries to move the play in meters
+
+`amount_vertical` Is the height it will try to move in, if `-1` it's based on the normal `amount`
+
+`no_fall_damage` The time in seconds to negate fall damage
 
 ## Give Item
 
@@ -42,14 +49,14 @@ Gives an item to the player, if it doesn't fit in the inventory it's dropped.
 	"id": "IronIngot",
 	"amount": "1",
 	"drop": false,
-	"spread": 200
+	"spread": 2
 }
 ```
 `id` The id of the item to give to the player, a list of available items can be found [here](https://github.com/GoryMoon/SatisfactoryStreamIntegration/wiki/Item-ids)
 
 `drop` If the item should be dropped in front of the player of given into the inventory
 
-`spread` is a range the is can randomize in front of the player to place the items
+`spread` Is a range in meters that it randomizes in front of the player to place the items
 
 ## Spawn Mob
 ```json
@@ -57,9 +64,35 @@ Gives an item to the player, if it doesn't fit in the inventory it's dropped.
 	"type": "spawn_mob",
 	"id": "SpaceRabbit",
 	"amount": "1",
-	"radius": 10
+	"radius": 10,
+	"persistent": true
 }
 ```
 `id` The id of the mob to spawn, a list of available items can be found [here](https://github.com/GoryMoon/SatisfactoryStreamIntegration/wiki/Mob-ids)
 
-`radius` The area around the player to spawn the mob in
+`radius` The area in meters around the player to spawn the mob in
+
+`persistent` If the mob would be persisted on save and not despawn after a couple of seconds.
+
+## Drop Bomb
+> **NOTE** There is for some reason no explosion sound atm
+```json
+{
+	"type": "drop_bomb",
+	"amount": "1",
+	"time": "5",
+	"height": "5",
+	"radius": "5",
+	"damage": "40",
+	"damage_radius": "5"
+}
+```
+`time` The time in seconds before the bomb explodes
+
+`height` How high above the player to spawn the bomb
+
+`radius` The area in meters around the player to spawn the bomb
+
+`damage` The amount of damage it should deal, the default is the vanilla amount, can be 0
+
+`damage_radius` The area around the explosion that should be damaged in meters
