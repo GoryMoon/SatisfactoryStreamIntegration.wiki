@@ -91,7 +91,7 @@ Gives an item to the player, if it doesn't fit in the inventory it's dropped.
 
 `height` How high above the player to spawn the bomb
 
-`radius` The area in meters around the player to spawn the bomb
+`radius` The area in meters around the player to spawn the bomb in
 
 `damage` The amount of damage it should deal, the default is the vanilla amount, can be 0
 
