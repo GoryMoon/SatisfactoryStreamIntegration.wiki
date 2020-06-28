@@ -7,7 +7,7 @@ All actions have the `"target": "self"` property, it can be `"self"`, `"random"`
 
 ## Heal Player
 
-Heals the player with the amount specified, 0 = full heal, negative value removes health
+Heals the player with the amount specified, negative value removes health
 ```json
 {
 	"type": "heal_player",
@@ -96,3 +96,19 @@ Gives an item to the player, if it doesn't fit in the inventory it's dropped.
 `damage` The amount of damage it should deal, the default is the vanilla amount, can be 0
 
 `damage_radius` The area around the explosion that should be damaged in meters
+
+## Emote
+
+Runs an emote
+```json
+{
+	"type": "emote",
+	"style": "Clap"
+}
+```
+
+| Style  |
+|--------|
+| Clap   |
+| Naruto |
+| Spin   |
