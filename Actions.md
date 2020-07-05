@@ -65,7 +65,9 @@ Gives an item to the player, if it doesn't fit in the inventory it's dropped.
 	"id": "SpaceRabbit",
 	"amount": "1",
 	"radius": 10,
-	"persistent": true
+	"persistent": true,
+	"scale_min": "1",
+	"scale_max": "1"
 }
 ```
 `id` The id of the mob to spawn, a list of available items can be found [here](https://github.com/GoryMoon/SatisfactoryStreamIntegration/wiki/Mob-ids)
@@ -73,6 +75,8 @@ Gives an item to the player, if it doesn't fit in the inventory it's dropped.
 `radius` The area in meters around the player to spawn the mob in
 
 `persistent` If the mob would be persisted on save and not despawn after a couple of seconds.
+
+`scale_min` and `scale_max` The included range to randomize the scale, if both are the same that scale is used
 
 ## Drop Bomb
 > **NOTE** There is for some reason no explosion sound atm
