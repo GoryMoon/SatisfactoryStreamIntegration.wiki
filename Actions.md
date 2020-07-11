@@ -131,4 +131,4 @@ Fakes that the fuse in the power lines is triggered
 }
 ```
 
-`chance` The chance from 0-100 that it will trigger the effect
+`"chance"` The chance from 0-100 that it will trigger the effect
