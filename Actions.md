@@ -5,9 +5,9 @@ All actions that have numbers as a string support the use of calculation from th
 
 All actions have the `"target": "self"` property, it can be `"self"`, `"random"` or any player name.
 
-All actions have the `delay_min` and `delay_max` property that can be used to randomize the time in seconds to delay the action.
+All actions have the `"delay_min"` and `"delay_max"` property that can be used to randomize the time in seconds to delay the action.
 
-All actions have the `silent` property that will run the action without printing the action message.
+All actions have the `"silent"` property that will run the action without printing the action message.
 
 ## Heal Player
 
