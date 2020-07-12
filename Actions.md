@@ -71,7 +71,9 @@ Gives an item to the player, if it doesn't fit in the inventory it's dropped.
 	"radius": 10,
 	"persistent": true,
 	"scale_min": "1",
-	"scale_max": "1"
+	"scale_max": "1",
+	"despawn_time": 0,
+	"kill_on_despawn": true
 }
 ```
 `id` The id of the mob to spawn, a list of available items can be found [here](https://github.com/GoryMoon/SatisfactoryStreamIntegration/wiki/Mob-ids)
@@ -81,6 +83,10 @@ Gives an item to the player, if it doesn't fit in the inventory it's dropped.
 `persistent` If the mob would be persisted on save and not despawn after a couple of seconds.
 
 `scale_min` and `scale_max` The included range to randomize the scale, if both are the same that scale is used
+
+`despawn_time` The time in seconds until the mod is despawned or killed
+
+`kill_on_despawn` If True the mob will be killed and ragdoll when the despawn timer hits, if False they will just disappear
 
 ## Drop Bomb
 > **NOTE** There is for some reason no explosion sound atm
@@ -131,4 +137,4 @@ Fakes that the fuse in the power lines is triggered
 }
 ```
 
-`"chance"` The chance from 0-100 that it will trigger the effect
+`chance` The chance from 0-100 that it will trigger the effect
