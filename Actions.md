@@ -128,8 +128,9 @@ Runs an emote
 | Spin   |
 
 ## Trigger Fuse
+Can trigger the fuse of connected networks with a chance, if it doesn't trigger it will fake it.
 
-Fakes that the fuse in the power lines is triggered
+Need to build the "Integration Power" pole and connect to network to make this work.
 ```json
 {
 	"type": "trigger_fuse",
@@ -137,4 +138,4 @@ Fakes that the fuse in the power lines is triggered
 }
 ```
 
-`chance` The chance from 0-100 that it will trigger the effect
+`chance` The chance from 0-100 that it will trigger for real, else it will fake a trigger
