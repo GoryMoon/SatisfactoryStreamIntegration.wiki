@@ -139,3 +139,17 @@ Need to build the "Integration Power" pole and connect to network to make this w
 ```
 
 `chance` The chance from 0-100 that it will trigger for real, else it will fake a trigger
+
+## Low Gravity
+Sets the gravity scale on the player when not in a vehicle
+```json
+{
+	"type": "low_gravity",
+	"amount": 0.1,
+	"reset_time": 300
+}
+```
+
+`amount` The amount to set it to, 1 is normal gravity
+
+`reset_time` The time until the gravity is reset in seconds
