@@ -24,7 +24,8 @@ Dropps all the items in front of the player
 ```json
 {
 	"type": "inventory_bomb",
-	"spread": 2
+	"spread": 2,
+	"drop_equipment": false
 }
 ```
 `spread` Is a range in meters that it randomizes in front of the player to place the items
