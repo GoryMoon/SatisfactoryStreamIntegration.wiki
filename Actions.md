@@ -163,16 +163,16 @@ Changes the color of a color slot in the paint gun.
 	"slot": 0,
 	"primary_colors": [
 		{
-			"red": "-1",
-			"green": "-1",
-			"blue": "-1"
+			"red": "-2",
+			"green": "-2",
+			"blue": "-2"
 		}
 	],
 	"secondary_colors": [
 		{
-			"red": "-1",
-			"green": "-1",
-			"blue": "-1"
+			"red": "-2",
+			"green": "-2",
+			"blue": "-2"
 		}
 	]
 }
