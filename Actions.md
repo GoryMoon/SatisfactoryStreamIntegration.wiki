@@ -154,3 +154,30 @@ Sets the gravity scale on the player when not in a vehicle
 `amount` The amount to set it to, 1 is normal gravity
 
 `reset_time` The time until the gravity is reset in seconds
+
+## Color Change
+Changes the color of a color slot in the paint gun.
+```json
+{
+	"type": "color_change",
+	"slot": 0,
+	"primary_colors": [
+		{
+			"red": "-1",
+			"green": "-1",
+			"blue": "-1"
+		}
+	],
+	"secondary_colors": [
+		{
+			"red": "-1",
+			"green": "-1",
+			"blue": "-1"
+		}
+	]
+}
+```
+
+`slot` The slot from 0-15 to change
+
+`*_colors` A list of colors to randomize from. Using `"-1"` will keep the color value from the current one.
