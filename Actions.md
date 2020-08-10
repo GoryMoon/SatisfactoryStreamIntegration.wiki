@@ -163,16 +163,16 @@ Changes the color of a color slot in the paint gun.
 	"slot": 0,
 	"primary_colors": [
 		{
-			"red": "-2",
-			"green": "-2",
-			"blue": "-2"
+			"red": "-3",
+			"green": "-3",
+			"blue": "-3"
 		}
 	],
 	"secondary_colors": [
 		{
-			"red": "-2",
-			"green": "-2",
-			"blue": "-2"
+			"red": "-3",
+			"green": "-3",
+			"blue": "-3"
 		}
 	]
 }
@@ -180,4 +180,10 @@ Changes the color of a color slot in the paint gun.
 
 `slot` The slot from 0-15 to change
 
-`*_colors` A list of colors to randomize from. Using `"-1"` will keep the color value from the current one.
+`*_colors` A list of colors to randomize from.
+
+| Value | Result                                                        |
+|-------|---------------------------------------------------------------|
+| -1    | Will keep the color value from the current one.               |
+| -2    | Random color value                                            |
+| -3    | If any value has this, it will randomize a hue in a HSV color |
